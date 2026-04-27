@@ -1,0 +1,1 @@
+function e(e,t=.9,n=1){if(!window.speechSynthesis)return;window.speechSynthesis.cancel();let r=new SpeechSynthesisUtterance(e);r.lang=`en-US`,r.rate=t,r.pitch=n;let i=window.speechSynthesis.getVoices(),a=i.find(e=>e.lang.startsWith(`en`)&&e.localService)||i.find(e=>e.lang.startsWith(`en`));a&&(r.voice=a),window.speechSynthesis.speak(r)}export{e as t};
